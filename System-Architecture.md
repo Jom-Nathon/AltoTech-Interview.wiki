@@ -1,4 +1,6 @@
 
+![image](https://github.com/user-attachments/assets/9cd40202-e72c-426b-8132-625dccf46cf4)
+
 # IoT
 Using Python script to create mock iot sensor reading. There are total of 46 sensors with 20 being iaq and 20 being life being and last 6 being power meter.
 # Database

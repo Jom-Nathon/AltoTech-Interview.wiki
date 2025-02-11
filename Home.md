@@ -37,5 +37,5 @@ This section contain a bird's-eye view of the deployment environment, including:
 * PGAdmin integration
 * Frontend environment
 
-### Getting Started
+## Getting Started
 Use the sidebar to navigate to detailed pages.
